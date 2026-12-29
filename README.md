@@ -2,7 +2,7 @@ Criado por [@lucas.silva.audio](https://www.instagram.com/lucas.silva.audio/)
 
 # Mixer compacto 7.0 padrão - tema REAPER
 
-Um tema REAPER 7 construído no layout padrão **7.0**com tiras de mixagem compactas no estilo Classic-1.x, para que dezenas de faixas caibam em uma tela em duas ou mais linhas. Desde a versão 1.3, ele usa os visuais do**LiveRig**: painéis de carvão escuro, botões planos do LiveRig, faders e knobs e medidores azuis - com todos os controles exatamente no tamanho e posição do Default 7.0.
+Um tema REAPER 7 construído no layout padrão **7.0 ** com tiras de mixagem compactas no estilo Classic-1.x, para que dezenas de faixas caibam em uma tela em duas ou mais linhas. Desde a versão 1.3, ele usa os visuais do**LiveRig**: painéis de carvão escuro, botões planos do LiveRig, faders e knobs e medidores azuis - com todos os controles exatamente no tamanho e posição do Default 7.0.
 
 ## Download
 
@@ -15,7 +15,7 @@ Versões mais recentes e mais antigas estão em [Releases page](https://github.c
 1. Baixe `Default_7.0_Compact_Mixer_v1.4.ReaperThemeZip`.
 2. No REAPER: **Opções → Temas → Carregar tema…** e escolha o arquivo
 (ou arraste-o para a janela do REAPER).
-3. Abra o mixer ( `Ctrl+M` ). Com **Mostrar várias linhas de faixas quando o tamanho
+3. Abra o mixer (`Ctrl+M`). Com **Mostrar várias linhas de faixas quando o tamanho
 permite** ativado no menu do mixer, as faixas são agrupadas em linhas.
 
 ## Layouts de mixagem
@@ -74,9 +74,8 @@ azul → âmbar → vermelho e as trilhas re-armadas mostram medidores azuis, n�
 
 ## Construído a partir de
 
-- Tema Cockos **Default 7.0** fornecido com o REAPER 7.83 ( `Default_7.0.ReaperThemeZip` ).
-- Layout changes are in [`source/rtconfig.txt`](source/rtconfig.txt): macro `drawMcpClassic`
-mais seus blocos `Layout` e o layout padrão do mixer (sem nome) aponta para ele.
+- Tema Cockos **Default 7.0** fornecido com o REAPER 7.83 (`Default_7.0.ReaperThemeZip`).
+- Layout changes are in [`source/rtconfig.txt `](source/rtconfig.txt): macro` drawMcpClassic `mais seus blocos` Layout` e o layout padrão do mixer (sem nome) aponta para ele.
 - visuais v1.3: controle imagens redesenhadas no estilo LiveRig em seus tamanhos originais, todos os outros
 imagens recoloridas para a paleta LiveRig, valores de cores em `rtconfig.txt ` e as cores `.ReaperTheme` atualizadas.
 
@@ -90,7 +89,7 @@ transporte (mesmos tamanhos e posições de antes), nomes de trilhas selecionada
 `Default_7.0_Compact_Mixer_v1.2`); os nomes das trilhas armadas novamente são verdes em vez de vermelhos no painel da trilha e nos layouts do mixer de estoque.
 - **v1.1** — medidores verdes armados novamente em todos os layouts, incluindo o mixer 7.0 padrão
 layouts e painel de pista (medidores verticais e horizontais).
-- **v1.0** — primeiro lançamento (como `Default_7.0_ClassicMixer` ).
+- **v1.0** — primeiro lançamento (como `Default_7.0_ClassicMixer`).
 
 ## Licença
 
